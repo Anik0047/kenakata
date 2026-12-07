@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# Kenakata
+
+A Bangladesh-first marketplace built with modern web technologies.
+
+## Project Overview
+
+Kenakata is a marketplace project designed for the Bangladesh market.
+
+The project is being developed from a clean foundation with a focus on maintainability, scalability, security, and real-world engineering practices.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | Full-stack React framework |
+| React | UI development |
+| TypeScript | Static type safety |
+| Tailwind CSS | Styling and design system |
+| ESLint | Code quality |
+| pnpm | Package management |
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- pnpm
+
+### Installation
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Development Server
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+## Available Commands
 
-To learn more about Next.js, take a look at the following resources:
+| Command | Description |
+|---|---|
+| `pnpm dev` | Start development server |
+| `pnpm build` | Create production build |
+| `pnpm start` | Start production server |
+| `pnpm lint` | Run ESLint |
+| `pnpm exec tsc --noEmit` | Check TypeScript |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```text
+kenakata/
+├── public/
+├── src/
+│   └── app/
+│       ├── globals.css
+│       ├── layout.tsx
+│       └── page.tsx
+├── package.json
+├── pnpm-lock.yaml
+├── tsconfig.json
+├── next.config.ts
+└── README.md
+```
 
-## Deploy on Vercel
+## Current Development Status
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The project is currently at its initial foundation stage.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Implemented:
+- Fresh Next.js setup
+- TypeScript configuration
+- Tailwind CSS setup
+- Global application layout
+- Minimal homepage
+
+Not implemented yet:
+- Admin dashboard
+- Authentication and authorization
+- Database and backend APIs
+- Customer storefront features
+- Vendor management
+- Order and payment management
+
+## Development Principles
+
+- Build features incrementally.
+- Understand the implementation before adding code.
+- Use real implementations instead of demo data.
+- Keep responsibilities separated.
+- Prioritize security, maintainability, and scalability.
+
+---
+
+**Project:** Kenakata  
+**Status:** Initial Foundation
